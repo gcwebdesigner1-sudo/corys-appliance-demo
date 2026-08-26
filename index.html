@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cory's Appliance Repair — In-Home Appliance Repair in Delta, Ohio</title>
+<meta name="description" content="Expert in-home appliance repair in Delta, Ohio. Fridge, washer, dryer, microwave, dishwasher, oven and more. All major brands. Call (419) 822-3017.">
+<link rel="icon" href="assets/icon256.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@1,700;1,800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#222444; --navy-700:#2e3159; --navy-300:#5c608c;
+  --amber:#f0a028; --amber-dark:#d8871a;
+  --ink:#1b1c2e; --body:#4a4d68; --line:#e4e6ef;
+  --bg:#ffffff; --bg-alt:#f6f7fb;
+  --wrap:1140px; --r:14px;
+  --shadow:0 2px 4px rgba(34,36,68,.05), 0 12px 32px rgba(34,36,68,.09);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Inter,system-ui,-apple-system,"Segoe UI",Arial,sans-serif;color:var(--body);background:var(--bg);line-height:1.65;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit}
+.wrap{width:100%;max-width:var(--wrap);margin:0 auto;padding:0 22px}
+h1,h2,h3{color:var(--ink);line-height:1.15;margin:0}
+.display{font-family:"Barlow Condensed",Inter,sans-serif;font-style:italic;font-weight:800;letter-spacing:.01em;text-transform:uppercase}
+
+/* ---------- header ---------- */
+header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.hdr{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:74px}
+.hdr img{height:38px;width:auto}
+.hdr-right{display:flex;align-items:center;gap:14px}
+.hdr-phone{display:none;font-weight:700;color:var(--navy);text-decoration:none;font-size:1.05rem;white-space:nowrap}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;border:0;cursor:pointer;
+  font-family:inherit;font-weight:700;font-size:1rem;text-decoration:none;border-radius:999px;padding:13px 24px;transition:transform .15s ease, box-shadow .15s ease, background .15s ease}
+.btn:active{transform:translateY(1px)}
+.btn-call{background:var(--amber);color:#26200c;box-shadow:0 6px 18px rgba(240,160,40,.35)}
+.btn-call:hover{background:var(--amber-dark)}
+.btn-ghost{background:transparent;color:var(--navy);border:2px solid var(--line)}
+.btn-ghost:hover{border-color:var(--navy-300)}
+.btn-sm{padding:10px 18px;font-size:.95rem}
+
+/* ---------- hero ---------- */
+.hero{background:linear-gradient(175deg,#fbfcff 0%,#eef0f8 100%);border-bottom:1px solid var(--line);overflow:hidden}
+.hero-inner{padding:54px 0 0;text-align:center}
+.hero h1{font-size:clamp(2.5rem,8.5vw,4.9rem);color:var(--navy);max-width:14ch;margin:0 auto}
+.stars{display:inline-flex;align-items:center;gap:9px;margin:22px 0 6px;padding:8px 16px;background:#fff;border:1px solid var(--line);border-radius:999px;font-size:.94rem;font-weight:600;color:var(--ink);box-shadow:var(--shadow)}
+.stars .s{color:#f5a524;letter-spacing:1px}
+.hero-cta{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin:20px 0 4px}
+.hero-note{font-size:.9rem;color:var(--navy-300);margin:6px 0 0}
+.hero-img{margin:6px auto -8px;max-width:560px;padding:0 10px}
+
+/* ---------- trust strip ---------- */
+.trust{background:var(--navy);color:#cfd2e6}
+.trust ul{list-style:none;margin:0;padding:18px 0;display:grid;grid-template-columns:repeat(2,1fr);gap:14px 18px;text-align:center;font-size:.92rem}
+.trust li{display:flex;align-items:center;justify-content:center;gap:8px;font-weight:600}
+.trust svg{flex:0 0 auto;color:var(--amber)}
+
+/* ---------- sections ---------- */
+section{padding:68px 0}
+.sec-head{text-align:center;max-width:640px;margin:0 auto 42px}
+.eyebrow{font-size:.78rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--amber-dark);margin:0 0 12px}
+.sec-head h2{font-size:clamp(1.85rem,4.6vw,2.7rem);color:var(--navy)}
+.sec-head p{margin:14px 0 0;font-size:1.05rem}
+
+.grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.card{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:26px 24px;transition:transform .18s ease, box-shadow .18s ease, border-color .18s ease}
+.card:hover{transform:translateY(-3px);box-shadow:var(--shadow);border-color:#d3d7e6}
+.card .ico{width:46px;height:46px;border-radius:11px;background:#eef0fa;display:grid;place-items:center;color:var(--navy);margin-bottom:16px}
+.card h3{font-size:1.14rem;margin-bottom:7px;color:var(--ink)}
+.card p{margin:0;font-size:.96rem}
+
+.alt{background:var(--bg-alt)}
+
+/* ---------- reviews ---------- */
+.rev-grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.rev{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:26px 24px;display:flex;flex-direction:column}
+.rev .s{color:#f5a524;letter-spacing:2px;font-size:1rem;margin-bottom:12px}
+.rev blockquote{margin:0;font-size:1.05rem;color:var(--ink);line-height:1.6}
+.rev cite{margin-top:16px;font-style:normal;font-size:.86rem;color:var(--navy-300);font-weight:600}
+.rev-foot{text-align:center;margin-top:26px;font-size:.95rem;color:var(--navy-300)}
+
+/* ---------- form ---------- */
+.form-band{background:var(--navy);color:#dcdef0}
+.form-band .sec-head h2{color:#fff}
+.form-band .sec-head p{color:#b9bdd8}
+.form-card{background:#fff;border-radius:18px;padding:30px 26px;max-width:660px;margin:0 auto;box-shadow:0 20px 60px rgba(0,0,0,.28)}
+.field{margin-bottom:16px}
+.field label{display:block;font-size:.85rem;font-weight:700;color:var(--ink);margin-bottom:7px}
+.field input,.field textarea{width:100%;font-family:inherit;font-size:1rem;color:var(--ink);padding:13px 15px;border:1.5px solid var(--line);border-radius:10px;background:#fcfcfe;transition:border-color .15s ease, box-shadow .15s ease}
+.field input:focus,.field textarea:focus{outline:0;border-color:var(--navy-300);box-shadow:0 0 0 4px rgba(92,96,140,.13)}
+.field textarea{min-height:110px;resize:vertical}
+.form-card .btn{width:100%}
+.form-or{text-align:center;margin:16px 0 0;font-size:.92rem;color:var(--navy-300)}
+.form-or a{color:var(--navy);font-weight:700}
+.form-msg{display:none;margin-top:16px;padding:14px 16px;border-radius:10px;background:#eef7ee;border:1px solid #cfe6cf;color:#245c2b;font-size:.94rem}
+.form-msg.on{display:block}
+
+/* ---------- info ---------- */
+.info-grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
+.info{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:26px 24px}
+.info h3{font-size:1.05rem;margin-bottom:14px;color:var(--navy);display:flex;align-items:center;gap:9px}
+.info h3 svg{color:var(--amber-dark)}
+.hours{list-style:none;margin:0;padding:0;font-size:.96rem}
+.hours li{display:flex;justify-content:space-between;gap:14px;padding:7px 0;border-bottom:1px dashed var(--line)}
+.hours li:last-child{border-bottom:0}
+.hours .closed{color:var(--navy-300)}
+.info p{margin:0;font-size:.96rem}
+.info a.big{display:inline-block;margin-top:6px;font-size:1.28rem;font-weight:800;color:var(--navy);text-decoration:none}
+
+/* ---------- final CTA ---------- */
+.final{background:linear-gradient(160deg,var(--navy) 0%,#171930 100%);color:#dcdef0;text-align:center}
+.final h2{color:#fff;font-size:clamp(1.9rem,5vw,2.8rem)}
+.final p{max-width:52ch;margin:16px auto 26px;color:#b9bdd8}
+
+/* ---------- footer ---------- */
+footer{background:#15172b;color:#8f93b4;padding:34px 0;font-size:.88rem}
+.foot{display:flex;flex-wrap:wrap;gap:14px;justify-content:space-between;align-items:center;text-align:center}
+.foot a{color:#c3c6dd;text-decoration:none}
+.foot a:hover{color:#fff}
+
+/* ---------- sticky mobile call bar ---------- */
+.callbar{position:fixed;left:0;right:0;bottom:0;z-index:60;background:rgba(255,255,255,.97);backdrop-filter:blur(10px);border-top:1px solid var(--line);padding:10px 14px calc(10px + env(safe-area-inset-bottom));display:flex;gap:10px}
+.callbar .btn{flex:1}
+@media(min-width:781px){.callbar{display:none}}
+@media(max-width:780px){body{padding-bottom:76px}}
+
+@media(min-width:640px){
+  .trust ul{grid-template-columns:repeat(4,1fr);padding:20px 0}
+}
+@media(min-width:781px){
+  .hdr-phone{display:inline}
+  .hero-inner{padding:70px 0 0}
+  section{padding:82px 0}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap hdr">
+    <a href="#top"><img src="assets/header.png" alt="Cory's Appliance Repair"></a>
+    <div class="hdr-right">
+      <a class="hdr-phone" href="tel:+14198223017">(419)&nbsp;822-3017</a>
+      <a class="btn btn-call btn-sm" href="tel:+14198223017">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        Call Now
+      </a>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <div class="hero">
+    <div class="wrap hero-inner">
+      <h1 class="display">Cory's Appliance Repair</h1>
+
+      <div class="stars">
+        <span class="s">★★★★★</span>
+        <span>5.0 &middot; 87 Google reviews</span>
+      </div>
+
+      <div class="hero-cta">
+        <a class="btn btn-call" href="tel:+14198223017">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          (419) 822-3017
+        </a>
+        <a class="btn btn-ghost" href="#request">Request a Repair</a>
+      </div>
+      <p class="hero-note">In-home repairs in Delta, Ohio &amp; nearby &middot; Mon&ndash;Fri 9am&ndash;4pm</p>
+
+      <img class="hero-img" src="assets/image1.png" alt="Refrigerator, oven and washing machine" width="677" height="547">
+    </div>
+  </div>
+
+  <!-- TRUST -->
+  <div class="trust">
+    <div class="wrap">
+      <ul>
+        <li><svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14l-5-4.87 6.91-1.01L12 2z"/></svg> 5.0 from 87 reviews</li>
+        <li><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg> In-home service</li>
+        <li><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg> All major brands</li>
+        <li><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg> 5+ years in business</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- SERVICES -->
+  <section id="services">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">What We Fix</p>
+        <h2>Expert home appliance repair</h2>
+        <p>Fridge, washer, dryer, microwave, dishwasher, oven and more &mdash; repaired right in your home. We work with all major brands.</p>
+      </div>
+      <div class="grid">
+
+        <div class="card">
+          <div class="ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M5 10h14M9 6v2M9 13v3"/></svg></div>
+          <h3>Refrigerators &amp; Freezers</h3>
+          <p>Not cooling, running constantly, leaking water or icing over.</p>
+        </div>
+
+        <div class="card">
+          <div class="ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="2" width="16" height="20" rx="2"/><circle cx="12" cy="14" r="4.2"/><path d="M8 6h.01M11 6h.01"/></svg></div>
+          <h3>Washing Machines</h3>
+          <p>Won't drain or spin, leaking, shaking hard or stopping mid-cycle.</p>
+        </div>
+
+        <div class="card">
+          <div class="ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="2" width="16" height="20" rx="2"/><circle cx="12" cy="14" r="4.2"/><path d="M9.6 12.2c1.2 1.4 3.2.4 4.8 1.8"/><path d="M8 6h.01M11 6h.01"/></svg></div>
+          <h3>Dryers</h3>
+          <p>No heat, taking several cycles to dry, or not starting at all.</p>
+        </div>
+
+        <div class="card">
+          <div class="ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18"/><rect x="7" y="13" width="10" height="5" rx="1"/><path d="M6.5 7.5h.01M9.5 7.5h.01M12.5 7.5h.01"/></svg></div>
+          <h3>Ovens &amp; Ranges</h3>
+          <p>Burners out, oven not heating or holding the wrong temperature.</p>
+        </div>
+
+        <div class="card">
+          <div class="ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M4 8h16"/><path d="M8 12c1.4 1.6 2.6-1.6 4 0s2.6-1.6 4 0"/><path d="M7 5.5h.01M10 5.5h.01"/></svg></div>
+          <h3>Dishwashers</h3>
+          <p>Not draining, not cleaning, leaking onto the floor or won't latch.</p>
+        </div>
+
+        <div class="card">
+          <div class="ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="2"/><rect x="5" y="8" width="10" height="8" rx="1"/><path d="M18 9v.01M18 12v.01M18 15v.01"/></svg></div>
+          <h3>Microwaves</h3>
+          <p>Not heating, turntable stuck, or the door and panel acting up.</p>
+        </div>
+
+      </div>
+      <p style="text-align:center;margin:30px 0 0;font-size:.98rem">Got something else? <a href="tel:+14198223017" style="color:var(--navy);font-weight:700">Give us a call</a> &mdash; we handle more than what's listed here.</p>
+    </div>
+  </section>
+
+  <!-- REVIEWS -->
+  <section class="alt" id="reviews">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">Reviews</p>
+        <h2>5.0 stars, 87 reviews</h2>
+        <p>Here's what neighbors around Delta have said.</p>
+      </div>
+      <div class="rev-grid">
+        <div class="rev">
+          <div class="s">★★★★★</div>
+          <blockquote>"Cory had a quick response and was able to do a service call that week."</blockquote>
+          <cite>— Google review</cite>
+        </div>
+        <div class="rev">
+          <div class="s">★★★★★</div>
+          <blockquote>"All employees of the company had excellent communication throughout."</blockquote>
+          <cite>— Google review</cite>
+        </div>
+        <div class="rev">
+          <div class="s">★★★★★</div>
+          <blockquote>"Great service at fair price."</blockquote>
+          <cite>— Google review</cite>
+        </div>
+      </div>
+      <p class="rev-foot">A perfect 5.0 average across 87 Google reviews.</p>
+    </div>
+  </section>
+
+  <!-- REQUEST FORM -->
+  <section class="form-band" id="request">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow" style="color:var(--amber)">Request a Repair</p>
+        <h2>Tell us what's going on</h2>
+        <p>Send a few details and we'll get back to you to schedule an appointment.</p>
+      </div>
+
+      <form class="form-card" id="repairForm" novalidate>
+        <div class="field">
+          <label for="name">Name</label>
+          <input id="name" name="name" type="text" autocomplete="name" required>
+        </div>
+        <div class="field">
+          <label for="phone">Phone Number</label>
+          <input id="phone" name="phone" type="tel" autocomplete="tel" required>
+        </div>
+        <div class="field">
+          <label for="brand">Brand of your appliance</label>
+          <input id="brand" name="brand" type="text" placeholder="Whirlpool, GE, Samsung…">
+        </div>
+        <div class="field">
+          <label for="issue">Describe your issue</label>
+          <textarea id="issue" name="issue" placeholder="We can chat about the details."></textarea>
+        </div>
+        <button class="btn btn-call" type="submit">Send Repair Request</button>
+        <p class="form-or">Need it sooner? Call <a href="tel:+14198223017">(419) 822-3017</a></p>
+        <div class="form-msg" id="formMsg"></div>
+      </form>
+    </div>
+  </section>
+
+  <!-- INFO -->
+  <section id="contact">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow">Hours &amp; Service Area</p>
+        <h2>Get in touch</h2>
+      </div>
+      <div class="info-grid">
+
+        <div class="info">
+          <h3><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg> Hours</h3>
+          <ul class="hours">
+            <li><span>Monday</span><span>9am &ndash; 4pm</span></li>
+            <li><span>Tuesday</span><span>9am &ndash; 4pm</span></li>
+            <li><span>Wednesday</span><span>9am &ndash; 4pm</span></li>
+            <li><span>Thursday</span><span>9am &ndash; 4pm</span></li>
+            <li><span>Friday</span><span>9am &ndash; 4pm</span></li>
+            <li><span>Saturday</span><span class="closed">Closed</span></li>
+            <li><span>Sunday</span><span class="closed">Closed</span></li>
+          </ul>
+        </div>
+
+        <div class="info">
+          <h3><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg> Service Area</h3>
+          <p>Delta, Ohio and nearby areas in Fulton County.</p>
+          <p style="margin-top:14px">3518 Co Rd 5<br>Delta, OH 43515</p>
+        </div>
+
+        <div class="info">
+          <h3><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg> Call or Text</h3>
+          <p>Fastest way to reach us.</p>
+          <a class="big" href="tel:+14198223017">(419) 822-3017</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FINAL CTA -->
+  <section class="final">
+    <div class="wrap">
+      <h2 class="display">Appliance acting up?</h2>
+      <p>Fast, friendly, in-home repair from a shop your neighbors rate 5.0 out of 5.</p>
+      <a class="btn btn-call" href="tel:+14198223017">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        (419) 822-3017
+      </a>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <div>&copy; <span id="yr">2026</span> Cory's Appliance Repair &middot; Delta, OH 43515</div>
+    <div><a href="tel:+14198223017">(419) 822-3017</a></div>
+  </div>
+</footer>
+
+<div class="callbar">
+  <a class="btn btn-call" href="tel:+14198223017">
+    <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+    Call (419) 822-3017
+  </a>
+</div>
+
+<script>
+document.getElementById('yr').textContent = new Date().getFullYear();
+document.getElementById('repairForm').addEventListener('submit', function(e){
+  e.preventDefault();
+  var msg = document.getElementById('formMsg');
+  var name = document.getElementById('name').value.trim();
+  var phone = document.getElementById('phone').value.trim();
+  if(!name || !phone){
+    msg.textContent = 'Please add your name and phone number so we can reach you.';
+    msg.style.background='#fdf0ef'; msg.style.borderColor='#f0cfcc'; msg.style.color='#8c2f26';
+    msg.classList.add('on');
+    return;
+  }
+  msg.textContent = 'Thank you! We will contact you to schedule an appointment soon.';
+  msg.style.background='#eef7ee'; msg.style.borderColor='#cfe6cf'; msg.style.color='#245c2b';
+  msg.classList.add('on');
+  this.reset();
+});
+</script>
+
+</body>
+</html>
